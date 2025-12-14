@@ -1,0 +1,13 @@
+node_modules
+.env
+.env.*
+dev.db
+/generated/prisma
+/.pnp*
+.DS_Store
+dist
+coverage
+npm-debug.log*
+yarn-error.log*
+.vscode
+.idea
