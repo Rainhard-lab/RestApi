@@ -69,9 +69,4 @@ src/
   utils/          # helpers (pagination, token, response)
 ```
 
-## Catatan Produksi
-- Gunakan database Postgres di production dan set `DATABASE_URL`.
-- Gunakan secret JWT unik dan kuat.
-- Pertimbangkan rate limiting, log ke file/ELK, reverse proxy (Nginx), dan PM2 untuk process manager.
-
 Informasi deployment ada di `DEPLOYMENT.md`.
